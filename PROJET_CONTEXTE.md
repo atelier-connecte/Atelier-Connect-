@@ -11,6 +11,21 @@
 
 ---
 
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+
+```
+STATUT DU PROJET : En production
+MISSION : Unification des offres site/outils et IA (2026-08-15) — En attente (mise en pause de la mission le 2026-11-24, mise à plat v7.7 : limite de 5 projets avec mission de fond ; renvoyée le 2026-11-05 pour un défaut sur téléphone, bloc Contact)
+IDÉES PARQUÉES :
+  - Lever les « À confirmer » (statut, utilisateurs, décisions figées)
+  - Formaliser les bugs dans BUGS.md après test manuel
+  - Initialiser graphify-out/
+  - Retirer la mention « Cascade » du pied de page
+```
+*(Bloc ajouté le 2026-10-30, validé par Kinder. Mise à plat du 2026-11-24 (v7.7, lot 3) : statut unique « En production », site en ligne en HTTPS sur atelier-connecte.keamder.com.)*
+
+---
+
 ## 1. IDENTITÉ DU PROJET
 
 | Champ | Valeur |
@@ -18,9 +33,9 @@
 | Nom | L'Atelier Connecté |
 | Type | Web |
 | Objectif en 1 phrase | Présenter l'offre de services numériques locaux et générer des prises de contact via un formulaire. |
-| Statut | ⚠️ À confirmer (En développement / En production) |
+| Statut | En production (site en ligne en HTTPS sur atelier-connecte.keamder.com ; mise à plat 2026-11-24) |
 | Utilisateurs actuels | ⚠️ À confirmer |
-| Dernière mise à jour de ce fichier | 2026-04-14 |
+| Dernière mise à jour de ce fichier | 2026-11-24 |
 
 ---
 
@@ -63,7 +78,6 @@ L-Atelier_connect-/
 ├── script.js
 ├── PROJET_CONTEXTE.md
 ├── README.md
-├── STACK_STANDARD.md
 ├── _archives/
 │   ├── GUIDE-EMAILJS.md
 │   ├── PROJET_CONTEXTE_TEMPLATE.md
@@ -145,10 +159,9 @@ L-Atelier_connect-/
 | CHANGELOG.md | Historique des missions terminées |
 | BUGS.md | Bugs connus et leur statut |
 | README.md | Présentation du projet |
-| STACK_STANDARD.md | Stack de référence |
 | CADRAGE_STRATEGIQUE.md | Identité, positionnement et règles de communication de L'Atelier Connecté |
 
-Tout autre fichier `.md` va dans `_archives/`.
+Tout autre fichier `.md` va dans `_archives/`. Les 3 gabarits `TEMPLATE_*.md` (speech, email, présentation) sont rangés dans `docs/` depuis le 2026-11-10 ; ceux d'email et de présentation sont dans `docs/archive/` (dossier d'archive du projet, R30 : hors limite de 5).
 
 ---
 
