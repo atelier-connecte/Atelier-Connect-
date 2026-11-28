@@ -34,6 +34,7 @@ IDÉES PARQUÉES :
 | Type | Web |
 | Objectif en 1 phrase | Présenter l'offre de services numériques locaux et générer des prises de contact via un formulaire. |
 | Statut | En production (site en ligne en HTTPS sur atelier-connecte.keamder.com ; mise à plat 2026-11-24) |
+| Publié | en ligne (https://atelier-connecte.keamder.com), vérifié le 2026-11-28 |
 | Utilisateurs actuels | ⚠️ À confirmer |
 | Dernière mise à jour de ce fichier | 2026-11-24 |
 
