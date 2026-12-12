@@ -15,14 +15,20 @@
 
 ```
 STATUT DU PROJET : En production
-MISSION : Unification des offres site/outils et IA (2026-08-15) — En attente (mise en pause de la mission le 2026-11-24, mise à plat v7.7 : limite de 5 projets avec mission de fond ; renvoyée le 2026-11-05 pour un défaut sur téléphone, bloc Contact)
+MISSION : aucune
+REPRISE
+  Fait : site en ligne en HTTPS sur atelier-connecte.keamder.com ; mise à plat du 2026-11-24 (v7.7, lot 3).
+  Reste : lever les « À confirmer » de la section 1 (utilisateurs actuels) ; formaliser les bugs après test manuel.
+  Prochaine action : Aucune : pas de mission ouverte (décision de Kinder, 2026-12-12) ; question gardée pour la prochaine réflexion : qui sont les utilisateurs actuels du site (champ « À confirmer » de la section 1) ?
+  Branche : à vérifier
+  Date : 2026-12-12
+SERVICES : section 2
 IDÉES PARQUÉES :
   - [À faire] Lever les « À confirmer » (statut, utilisateurs, décisions figées)
   - [À faire] Formaliser les bugs dans BUGS.md après test manuel
   - [À faire] Initialiser graphify-out/
   - [À faire] Retirer la mention « Cascade » du pied de page
 ```
-*(Bloc ajouté le 2026-10-30, validé par Kinder. Mise à plat du 2026-11-24 (v7.7, lot 3) : statut unique « En production », site en ligne en HTTPS sur atelier-connecte.keamder.com.)*
 
 ---
 
@@ -65,6 +71,15 @@ IDÉES PARQUÉES :
 - Stockage fichiers : Fichiers locaux (`assets/`)
 - Mise en ligne : GitHub Pages (documenté dans `README.md`)
 - Autres : EmailJS (envoi formulaire), Google Fonts, CDN jsDelivr (lib EmailJS)
+
+**Services** (R84 ; aucun service = « aucun » ; jamais de clé ni de mot de passe)
+
+| Service | À quoi il sert | Outil d'accès | État de connexion |
+|---|---|---|---|
+| EmailJS | Envoi du formulaire de contact | à vérifier | à vérifier |
+| GitHub Pages | Mise en ligne du site | gh | connecté (PC fixe, 2026-12-12) |
+| Google Fonts | Polices du site | à vérifier | à vérifier |
+| jsDelivr (CDN) | Bibliothèque EmailJS | à vérifier | à vérifier |
 
 ---
 
@@ -197,6 +212,18 @@ Tout autre fichier `.md` va dans `_archives/`. Les 3 gabarits `TEMPLATE_*.md` (s
 3. Formaliser les bugs connus dans `BUGS.md` si nécessaire après test manuel.
 
 ---
+
+### Sorti du bloc STATUT le 2026-12-12
+```
+STATUT DU PROJET : En production
+MISSION : Unification des offres site/outils et IA (2026-08-15) — En attente (mise en pause de la mission le 2026-11-24, mise à plat v7.7 : limite de 5 projets avec mission de fond ; renvoyée le 2026-11-05 pour un défaut sur téléphone, bloc Contact)
+IDÉES PARQUÉES :
+  - [À faire] Lever les « À confirmer » (statut, utilisateurs, décisions figées)
+  - [À faire] Formaliser les bugs dans BUGS.md après test manuel
+  - [À faire] Initialiser graphify-out/
+  - [À faire] Retirer la mention « Cascade » du pied de page
+*(Bloc ajouté le 2026-10-30, validé par Kinder. Mise à plat du 2026-11-24 (v7.7, lot 3) : statut unique « En production », site en ligne en HTTPS sur atelier-connecte.keamder.com.)*
+```
 
 ## 10. NORMES DE DESIGN
 
