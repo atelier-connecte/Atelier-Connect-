@@ -1,5 +1,18 @@
 # CHANGELOG
 
+2026-12-16 — Remise à plat de la fiche (mission « Remise à plat des fiches ») : ligne Famille (Perso) ajoutée, branche relevée, titre du bloc STATUT au gabarit, mission en attente passée en section 9. Ancien bloc STATUT retiré de la fiche, conservé ici mot pour mot :
+
+```
+STATUT DU PROJET : En production
+MISSION : Unification des offres site/outils et IA (2026-08-15) — En attente (mise en pause de la mission le 2026-11-24, mise à plat v7.7 : limite de 5 projets avec mission de fond ; renvoyée le 2026-11-05 pour un défaut sur téléphone, bloc Contact)
+IDÉES PARQUÉES :
+  - [À faire] Lever les « À confirmer » (statut, utilisateurs, décisions figées)
+  - [À faire] Formaliser les bugs dans BUGS.md après test manuel
+  - [À faire] Initialiser graphify-out/
+  - [À faire] Retirer la mention « Cascade » du pied de page
+*(Bloc ajouté le 2026-10-30, validé par Kinder. Mise à plat du 2026-11-24 (v7.7, lot 3) : statut unique « En production », site en ligne en HTTPS sur atelier-connecte.keamder.com.)*
+```
+
 2026-11-30 — Fiche remise d'aplomb (accord de Kinder : « Oui, corrige les fiches ») : Type écrit devant 4 lignes d'idées (décision 46 de Pilotage).
 2026-11-24 — Mise à plat (v7.7, lot 3) : statut unique En production
 2026-11-24 — Mise à plat (v7.7) : mission « Unification des offres » passée « En attente » (limite de 5 projets avec mission de fond, R58)
