@@ -9,9 +9,12 @@
 > Toute décision technique qui le contredit est interdite.
 > Si une demande sort de ce cadre : poser UNE question avant d'agir.
 
+**Famille** : Perso
+**Dernière mise à jour** : 2026-12-16
+
 ---
 
-## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+## STATUT — fait foi pour les statuts (lu par Pilotage)
 
 ```
 STATUT DU PROJET : En production
@@ -20,8 +23,8 @@ REPRISE
   Fait : site en ligne en HTTPS sur atelier-connecte.keamder.com ; mise à plat du 2026-11-24 (v7.7, lot 3).
   Reste : lever les « À confirmer » de la section 1 (utilisateurs actuels) ; formaliser les bugs après test manuel.
   Prochaine action : Aucune : pas de mission ouverte (décision de Kinder, 2026-12-12) ; question gardée pour la prochaine réflexion : qui sont les utilisateurs actuels du site (champ « À confirmer » de la section 1) ?
-  Branche : à vérifier
-  Date : 2026-12-12
+  Branche : main, dépôt atelier-connecte/Atelier-Connect-
+  Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :
   - [À faire] Lever les « À confirmer » (statut, utilisateurs, décisions figées)
@@ -37,12 +40,13 @@ IDÉES PARQUÉES :
 | Champ | Valeur |
 |---|---|
 | Nom | L'Atelier Connecté |
+| Famille | Perso |
 | Type | Web |
 | Objectif en 1 phrase | Présenter l'offre de services numériques locaux et générer des prises de contact via un formulaire. |
 | Statut | En production (site en ligne en HTTPS sur atelier-connecte.keamder.com ; mise à plat 2026-11-24) |
 | Publié | en ligne (https://atelier-connecte.keamder.com), vérifié le 2026-11-28 |
 | Utilisateurs actuels | ⚠️ À confirmer |
-| Dernière mise à jour de ce fichier | 2026-11-24 |
+| Dernière mise à jour de ce fichier | 2026-12-16 |
 
 ---
 
@@ -210,20 +214,9 @@ Tout autre fichier `.md` va dans `_archives/`. Les 3 gabarits `TEMPLATE_*.md` (s
 1. Valider et compléter les champs marqués `⚠️ À confirmer`.
 2. Finaliser la reprise P2 (archivage docs + vérification structure + alignement validé).
 3. Formaliser les bugs connus dans `BUGS.md` si nécessaire après test manuel.
+4. Mission « Unification des offres site/outils et IA » (2026-08-15) : en attente (mise en pause le 2026-11-24, mise à plat v7.7 : limite de 5 projets avec mission de fond ; renvoyée le 2026-11-05 pour un défaut sur téléphone, bloc Contact). À trancher par Kinder : la reprendre ou la laisser en attente ?
 
 ---
-
-### Sorti du bloc STATUT le 2026-12-12
-```
-STATUT DU PROJET : En production
-MISSION : Unification des offres site/outils et IA (2026-08-15) — En attente (mise en pause de la mission le 2026-11-24, mise à plat v7.7 : limite de 5 projets avec mission de fond ; renvoyée le 2026-11-05 pour un défaut sur téléphone, bloc Contact)
-IDÉES PARQUÉES :
-  - [À faire] Lever les « À confirmer » (statut, utilisateurs, décisions figées)
-  - [À faire] Formaliser les bugs dans BUGS.md après test manuel
-  - [À faire] Initialiser graphify-out/
-  - [À faire] Retirer la mention « Cascade » du pied de page
-*(Bloc ajouté le 2026-10-30, validé par Kinder. Mise à plat du 2026-11-24 (v7.7, lot 3) : statut unique « En production », site en ligne en HTTPS sur atelier-connecte.keamder.com.)*
-```
 
 ## 10. NORMES DE DESIGN
 
